@@ -9,11 +9,16 @@ body {
 h1 {
     color: white;
     font-size: 20px;
-    text-decoration: underline #3A30DA 2px;
+    margin-right: 50px;
+}
+
+h2 {
+    font-size: 18px;
+    margin-right: 50px;
 }
 
 p {
-    font-size: 18px;
+    font-size: 16px;
     line-height: 1.6;
     margin-right: 50px;
     
@@ -25,6 +30,10 @@ img{
   object-fit: fill;
 }
 
+.image-flex {
+    display: flex;
+    gap: 16px;
+}
 /* three-js flamingo container */
 #scene-container {
     width:  100%;
@@ -128,9 +137,24 @@ ul{
 .main {
     padding-left: 350px;
     text-align: left;
-    margin-bottom: 100px;
+    margin-bottom: 500px;
+    margin-top: -450px;
+    padding: 0;
+
 }
 
 .title {
-    text-decoration: underline #3A30DA 2px;
+    text-decoration: underline #1b0ff6 2px;
 } 
+
+.notecard {
+    border: 2px solid #ede8e8;
+    border-radius: 12px;
+    padding: 20px;
+    margin-left: 350px;
+    padding: 25px;
+    max-width: 950px;
+    position: relative;
+    background-color: #9893e9;
+}
+
