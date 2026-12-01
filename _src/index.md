@@ -1,12 +1,15 @@
 ---
-title: Digit 400 Tech Issue Research Guide
+title: "Digit 400: Tech Issue Research Guide"
 layout: base.njk
-information: Privacy Protections in Wearable Technology
 ---
-Have you ever wondered about the privacy of your data? In todays age we all have various forms of technology, iPhones, iPads, computers, smartwatches, airpods, vr headsets, etc. etc. All forms of technology gather some kind of information from users, typically listed in the 'Privacy Policy' that we so often click through. This guide is to inform you about the kind of data that your devices are collecting, specifically wearable devices. Dont be alarmed! There are tips to protect your data as well.
+# Data Protection: 
+## Privacy Concerns in Wearable Technology
+As technology continues to advance, the importance of data privacy is often overlooked with the constant excitement around the release of new technology. From new smartphones and computers to smartwatches and virtual reality (VR) devices, our current generation relies on technology more than ever before. 
+This guide focuses on the privacy concerns associated with wearable devices, specifically smartwatches and virtual reality (VR) and augmented reality (AR) devices. It explores the different types of information these devices collect, the potential risks from data collection, and steps to better protect your personal privacy and data.
+
 
 ---
-<h1>Progess: in the works!</h1>
+<!-- <h1>Progess: in the works!</h1>
 
 <p>Explore my interactive 3D VR Headset and Smartwatch!</p>
 
@@ -15,6 +18,6 @@ Have you ever wondered about the privacy of your data? In todays age we all have
     <div id="scene-container"></div>
     <script type="module" src="./js/threeScene.js"></script>
   </template>
-</is-land>
+</is-land> -->
 
 <!-- this will be a 3D modeled headset and smartwatch that I will build in Blender and make it interactive with three-js -->

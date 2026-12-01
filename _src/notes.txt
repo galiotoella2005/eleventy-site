@@ -1,0 +1,115 @@
+Privacy protection on wearable devices:
+1. Read privacy policy
+- how data is collected and how it is shared
+2. Turn off location tracking
+- exact user loaction is sensitive data
+- turning off the device when not using it controls the ammount of data being collected
+3. Real world examples : smartwatch being stolen
+- enable a pin so that data is not accessed if stolen
+4. Wipe old data from old devices
+- data is permanently removed
+5. Update VR headset regularly
+6. Disable VR voice commands
+7. Practice good cyber securtiy
+- MFA
+- password hygine 
+8. Limit personal information
+- birthdays
+
+Data concerns with VR headsets:
+1. Biometric data
+- Eye movements, pupil dilation, facial expressions, and even heart rate—all of which can be used to infer emotions and reactions
+2. Behavioral data
+- How users interact with digital objects, their movement within virtual spaces, and response patterns
+3. Location data
+- Shows the physical location of where users interact with AR/VR applications
+4. Voice and audio data
+- recorded conversations
+- if leaked or stolen criminals can log in and access sensitive info
+2. Example: voice phishing
+- Apple's vision pro VR headset has a voice command
+- Cyber criminals take the speach content and mimics the users voice to trick people into sharing close and personal info
+3. Meta’s Quest 3 VR headset can have outward-facing cameras that gather data like the dimensions of the room you’re playing in and the placement of your furniture
+- In the wrong hands, this data can reveal everything from where your family shops to how much money you have
+4. One study found that just a few minutes of movement data collected through a VR escape room game gave researchers enough information to infer a player’s geolocation, age, relative fitness level, and physical or mental disabilities
+5. Meta’s VR app store offers a lot of third-party apps to choose from — and each one you download can collect and store your personal data
+- Each app will likely have its own privacy settings
+6. Lack of transparency
+- lengthy privacy policies
+
+
+Data concerns with AR headsets:
+1. Unreliable content 
+- Google Glass enhances reality by adding digital images/sounds
+- This relies on 3rd party vendors who can spread misinformation
+2. Social engineering attack
+- Cyber criminals can use AR to distort a users perception of reality and trick them into revealing personal info
+3. Network credential theft
+- Criminals can steal network credentials from Android wearable devices that are used with AR headsets
+- If users store credit card details and mobile payment in their profiles for AR shopping they’re at risk
+
+Data concerns with Smartwatches:
+1. Examples :  In 2025, Apple settled a class-action lawsuit after it was revealed the Siri voice assistant was recording conversations on the Apple Watch via accidental activations. Google also agreed to pay nearly $400 million in a settlement in 2022 after investigations showed the company continued tracking Fitbit user location data after users had turned off location tracking.
+2. Not covered by HIPPA (health insurance portability and accountability act)
+- HIPPA protects covered entities or business associates (doctors, hospitals, and insurance providers)
+- Companies like FitBit or Apple are not considered covered
+- Health information that would be covered in a hospital can be unprotected when collected through a smartwatch
+
+Benefits of Smartwatches:
+1. Steps, tracks heart rate, VO2 max (oxygen uptake) = accurate 
+2. Calorie counting and sleep time = inaccurate
+3. Also collects skin temperature and physical activity
+
+How companies use health data against you (smartwatches): Use Data for Marketing and Product Development
+1. Wearable tech companies track your data and sell it back to you
+- they sell the data (Heart rate, sleep pattern, oxygen level) through a subscription model 
+3. Data partnerships
+- monetizing data by selling the data to insurance companies, employers, and researchers
+4. Example:
+If a website wants to earn more money they need visitors, and to do that they need to know when they are awake to interest them (sleeping routine from your smartwatch) 
+5. Eco-system Lock-in
+- brands motivate their customers to use products of the same brand
+- ex- you have an iPhone and Apple also has a smartwatch series
+
+How companies use data against you (VR):
+1. All VR have privacy policies
+- All use cookies/beacons to collect and store data 
+- Cookies are small files that store things like login information and ads
+2. Location info
+- timezone and country you live in for apps and available content ensuring that user experiences are relevant for your part of the world with proper language availability and time-sensitive software upgrades
+3. All will share aggregate data with third-party companies 
+- the statistics of when people are actively playing and the numbers of regional users
+4. Data about IP adresses
+- name, email, DOB
+5. Marketing Strategies
+- Microsoft, it's stated in the privacy policy that "we use data to help show more relevant ads, whether in our own products supported by advertising like MSN and Bing, or in products offered by third parties."
+
+Examples- GOOD privacy policies:
+1. Apple Vision Pro Privacy Policies (June 2023)
+- Optic ID uses the uniqueness of an eye’s iris to authorize purchases and unlock passwords.
+- Optic ID data is encrypted and never leaves a user’s device
+- Eye input is not shared with Apple, third-party apps, or websites
+- Data from cameras and sensors is processed at the system level, so individual apps do not need to see your surroundings
+
+2. Meta Quest 2 Privacy Policies: 
+- Users no longer require a data-collecting Facebook account
+- New Privacy Tab informs users what data is being collected
+- Meta is said to be working on improved parental controls since they lowered the age restriction for young users from 13 to 10
+- Data collected from young users will used to deliver “age-appropriate experiences” but will not be used to serve ads to children
+- Parents can delete their children’s profiles and data
+
+Examples- GOOD smartwatches to invest in
+1. Garmin Fenix 7 Pro ($570)
+- privacy policiy uses plain language easy to understand
+- health metrics processed in the app
+- syncs to the companion app (Garmin Connect) but not raw data only processed results
+2. Bangle.js ($30)
+- open source smartwatch, firmware is on GitHub
+- no corporate privacy policy 
+- display notifications, track steps, show heart rate, run small JavaScript apps, connect to your phone via Bluetooth
+- does not generate detailed health insights
+
+VR regulations:
+1. GDPR (EU) - Requires explicit consent for biometric data collection, grants users the right to delete their data, and limits automated profiling
+2. CCPA (California, U.S.) – Provides users with data access, deletion rights, and enhanced protections for biometric information
+3. COPPA (U.S.) – Mandates parental consent before collecting data from children under 13

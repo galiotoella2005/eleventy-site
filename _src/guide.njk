@@ -17,6 +17,7 @@ permalink: guide.html
 
   {% for section in sections %}
   <section class="main" id="{{ section.data.title | slugify }}">
+  <div class="notecard">
     <h2 class="title">{{ section.data.title }}</h2>
     {% if section.data.image %}
     <figure>
@@ -27,6 +28,7 @@ permalink: guide.html
     </figure>
     {% endif %}
     {{ section.templateContent | safe }}
+    </div>
   </section>
   {% endfor %}
 </main>

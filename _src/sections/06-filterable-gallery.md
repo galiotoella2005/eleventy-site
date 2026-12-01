@@ -1,5 +1,5 @@
 ---
-title: Filterable Gallery
+title: Explore the best rated wearables
 order: 6
 ---
 
@@ -8,17 +8,17 @@ order: 6
 <div id="gallery" v-scope="{ active: 'all' }">
   <div class="filters">
     <button @click="active = 'all'" :class="{ on: active === 'all' }" :aria-pressed="active === 'all'">All</button>
-    <button @click="active = 'sketches'" :class="{ on: active === 'sketches' }" :aria-pressed="active === 'sketches'">Sketches</button>
-    <button @click="active = 'photos'" :class="{ on: active === 'photos' }" :aria-pressed="active === 'photos'">Photos</button>
+    <button @click="active = 'smartwatches'" :class="{ on: active === 'smartwatches' }" :aria-pressed="active === 'sketches'">Smartwatches</button>
+    <button @click="active = 'vr'" :class="{ on: active === 'vr' }" :aria-pressed="active === 'vr'">VR headsets</button>
     <button @click="active = 'type'" :class="{ on: active === 'type' }" :aria-pressed="active === 'type'">Type</button>
   </div>
-  <section class="topic" v-show="active === 'all' || active === 'sketches'">
-    <h3>Sketches</h3>
-    <img src="images/sketches/sketchofvr.jpeg" alt="Sketch of VR headset">
-    <img src="images/sketches/sketchvrman.jpeg" alt="Sketch of man wearing vr heaset">
+  <section class="topic" v-show="active === 'all' || active === 'smartwatches'">
+    <h3>Smartwatches</h3>
+    <img src="garmin.webp" alt="Image of Garmin Fenix 7 Pro">
+    <img src="withingswatch.avif" alt="Image of Withings ScanWatch 2">
   </section>
-  <section class="topic" v-show="active === 'all' || active === 'photos'">
-    <h3>Photos</h3>
+  <section class="topic" v-show="active === 'all' || active === 'vr'">
+    <h3>VR headsets</h3>
     <img src="images/photos/vrheadset_girl.jpg" alt="Girl wearing a VR headset with a colorful background">
     <img src="images/photos/vrheadset_pink.jpeg" alt="Vr headset with colorful background">
   </section>
@@ -37,3 +37,5 @@ order: 6
   </template>
 
 </is-land>
+
+If you would like to read more about **why** these devices are the top rated <a href="https://medium.com/@hassanali001/wearable-tech-that-doesnt-harvest-your-soul-a-ranked-list-of-privacy-conscious-devices-4b18072ed68a">read more here</a>
