@@ -2,22 +2,22 @@
 title: "Digit 400: Tech Issue Research Guide"
 layout: base.njk
 ---
-# Data Protection: 
+## Data Protection: 
 ## Privacy Concerns in Wearable Technology
-As technology continues to advance, the importance of data privacy is often overlooked with the constant excitement around the release of new technology. From new smartphones and computers to smartwatches and virtual reality (VR) devices, our current generation relies on technology more than ever before. 
-This guide focuses on the privacy concerns associated with wearable devices, specifically smartwatches and virtual reality (VR) and augmented reality (AR) devices. It explores the different types of information these devices collect, the potential risks from data collection, and steps to better protect your personal privacy and data.
+
+<!-- <section id="about" class="details"> 
+As technology continues to advance, the importance of data privacy is often overlooked with the constant excitement around the release of new technology. From new smartphones and computers to smartwatches and virtual reality (VR) devices, our current generation relies on technology more than ever before. This guide focuses on the privacy concerns associated with wearable devices, specifically smartwatches and virtual reality (VR) and augmented reality (AR) devices. It explores the different types of information these devices collect, the potential risks from data collection, and steps to better protect your personal privacy and data.</section>
 
 
----
-<!-- <h1>Progess: in the works!</h1>
+<section class="scroll-button"><a href="#about" class="decor">Explore More</a></section>
 
-<p>Explore my interactive 3D VR Headset and Smartwatch!</p>
 
-<is-land on:visible>
-  <template data-island>
+
+<!-- <div class="js-scene"><is-land on:visible> -->
+  <!-- <template data-island>
     <div id="scene-container"></div>
     <script type="module" src="./js/threeScene.js"></script>
   </template>
-</is-land> -->
+</is-land> </div> -->
 
 <!-- this will be a 3D modeled headset and smartwatch that I will build in Blender and make it interactive with three-js -->

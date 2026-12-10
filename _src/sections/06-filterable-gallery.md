@@ -39,5 +39,3 @@ order: 6
 </is-land>
 
 If you would like to read more about **why** these devices are the top rated <a href="https://medium.com/@hassanali001/wearable-tech-that-doesnt-harvest-your-soul-a-ranked-list-of-privacy-conscious-devices-4b18072ed68a">read more here</a>
-
-Check out my zotero library <a href="https://www.zotero.org/groups/6650821/tech_issue_research/library">click here</a>
