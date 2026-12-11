@@ -17,6 +17,7 @@
       
 </head>
 <body>
+
 <header class="site-header">
 <nav class="holo">
     <a href="index.html">Home</a>
@@ -25,9 +26,13 @@
     <a href="https://www.zotero.org/groups/6650821/tech_issue_research/library">Zotero Library</a>
 </nav>
 </header>
+
 <div class="home-page">
-<h1>My Tech Issue Guide </h1>
+
+<div class="home-layout">
+<h1> </h1>
 <p></p>
+
 
 
 <main class="guide">
@@ -39,7 +44,7 @@
     
       <li class="site"><a href="#how-these-devices-track-your-data">How these devices track your data</a></li>
     
-      <li class="site"><a href="#steps-you-can-take-to-protect-your-data">Steps you can take to protect your data</a></li>
+      <li class="site"><a href="#how-can-this-be-potentially-dangerous">How can this be potentially dangerous?</a></li>
     
       <li class="site"><a href="#what-this-data-is-being-used-for">What this data is being used for</a></li>
     
@@ -80,11 +85,8 @@
 <p><strong>Biometric data:</strong> VR headsets can gather biometric data through eye movements, pupil dilation, facial expressions, and heart rate. All of this data can be used to infer emotions and reactions.</p>
 <p><strong>Behavioral data:</strong> Behavioral data is how users interact with digital objects, their movement within virtual spaces, and response patterns.</p>
 <p><strong>Location data:</strong> Location data shows the physical location of where users interact with AR/VR applications.</p>
-<p><strong>How can this be potentially dangerous?</strong></p>
-<p><strong>Situation</strong>: Meta’s Quest 3 VR headset can have outward-facing cameras that gather data like the dimensions of the room you’re playing in and the placement of your furniture.</p>
-<p><strong>Problem:</strong> In the wrong hands, this data can reveal everything from where your family shops to how much money you have!</p>
-<p><strong>Situation:</strong> Meta’s VR app store offers a lot of third-party apps to choose from and each one you download can collect and store your personal data.</p>
-<p><strong>Problem</strong>: Each app will likely have its own privacy settings and combined with the lack of transparency and lengthy privacy policies it can be difficult to understand what personal information you're giving away</p>
+<h3>Types of data Smartwatches collect:</h3>
+<p><strong>Health Information:</strong> Smartwatches collect things like number of steps, heart rate, VO2 max (oxygen uptake), calorie counting, sleep time, skin temperature and physical activity</p>
 <!-- <figure>
 <img src="images/smartwatch.jpg" alt="A wrist with a smartwatch">
 <figcaption>Photo by GettyImages, <a href="https://mcpress.mayoclinic.org/uploads/2024/10/LearnWearableDevicexGettyImages-1130693402-1120x640.jpg">Source</a></figcaption>
@@ -93,14 +95,19 @@
     </div>
   </section>
   
-  <section class="main" id="steps-you-can-take-to-protect-your-data">
+  <section class="main" id="how-can-this-be-potentially-dangerous">
   <div class="notecard">
-    <h2 class="title">Steps you can take to protect your data</h2>
+    <h2 class="title">How can this be potentially dangerous?</h2>
     
-    <h3>Types of data smartwatches collect:</h3>
-<p><strong>How can this be potentially dangerous?</strong></p>
+    <p><strong>Examples</strong></p>
+<p><strong>Situation 1</strong>: Meta’s Quest 3 VR headset can have outward-facing cameras that gather data like the dimensions of the room you’re playing in and the placement of your furniture.</p>
+<p><strong>Problem:</strong> In the wrong hands, this data can reveal everything from where your family shops to how much money you have!</p>
+<p><strong>Situation 2:</strong> Meta’s VR app store offers a lot of third-party apps to choose from and each one you download can collect and store your personal data.</p>
+<p><strong>Problem</strong>: Each app will likely have its own privacy settings and combined with the lack of transparency and lengthy privacy policies it can be difficult to understand what personal information you're giving away</p>
 <p><strong>Situation 1:</strong> In 2025, Apple settled a class-action lawsuit after it was revealed the Siri voice assistant was recording conversations on the Apple Watch via accidental activations.</p>
+<p><strong>Problem:</strong> Sensitive information can be included in your conversations, which in the wrong hands can be leaked to the wrong people.</p>
 <p><strong>Situation 2:</strong> Google also agreed to pay nearly $400 million in a settlement in 2022 after investigations showed the company continued tracking Fitbit user location data after users had turned off location tracking.</p>
+<p><strong>Problem:</strong> Location data is sensitive information, putting you at risk of various things like home break-ins.</p>
 <p><strong>Further reading:</strong> If you are interested in learing how AI ties into this subject you can check out this <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11314694/">article on LLM's and Smartwatches.</a></p>
 <!-- -Essential reading: Are you interested in investing in privacy safe smartwatches? Check out this article to learn more about privacy friendly watches. <a href="https://medium.com/@hassanali001/wearable-tech-that-doesnt-harvest-your-soul-a-ranked-list-of-privacy-conscious-devices-4b18072ed68a
 ">Click me!</a> -->
@@ -179,14 +186,15 @@ If you are no longer using a device, consider wiping the data so that it is perm
 <div id="gallery" v-scope="{ active: 'all' }">
   <div class="filters">
     <button @click="active = 'all'" :class="{ on: active === 'all' }" :aria-pressed="active === 'all'">All</button>
-    <button @click="active = 'smartwatches'" :class="{ on: active === 'smartwatches' }" :aria-pressed="active === 'sketches'">Smartwatches</button>
+    <button @click="active = 'smartwatches'" :class="{ on: active === 'smartwatches' }" :aria-pressed="active === 'smartwatches'">Smartwatches</button>
     <button @click="active = 'vr'" :class="{ on: active === 'vr' }" :aria-pressed="active === 'vr'">VR headsets</button>
     <button @click="active = 'type'" :class="{ on: active === 'type' }" :aria-pressed="active === 'type'">Type</button>
   </div>
   <section class="topic" v-show="active === 'all' || active === 'smartwatches'">
     <h3>Smartwatches</h3>
-    <img src="garmin.webp" alt="Image of Garmin Fenix 7 Pro">
-    <img src="withingswatch.avif" alt="Image of Withings ScanWatch 2">
+  <img src="./images/Smartwatches/garmin.webp" alt="Garmin watch">
+  <img src="./images/Smartwatches/withings.webp" alt="Withings watch">
+  <img src="./images/Smartwatches/withingswatch.avif" alt="Withings ScanWatch">
   </section>
   <section class="topic" v-show="active === 'all' || active === 'vr'">
     <h3>VR headsets</h3>
@@ -199,12 +207,12 @@ If you are no longer using a device, consider wiping the data so that it is perm
     <img src="images/type/smartwatch2.jpeg" alt="Smartwatch with a colorful background">
   </section>
 </div>
-  <template data-island>
-    <script type="module">
-      import { createApp } from './js/petite-vue.js'
-      createApp().mount('#gallery')
-    </script>
-  </template>
+<template data-island>
+<script type="module">
+  import { createApp } from './js/petite-vue.js'
+  createApp().mount('#gallery')
+</script>
+</template>
 </is-land>
 <p>If you would like to read more about <strong>why</strong> these devices are the top rated <a href="https://medium.com/@hassanali001/wearable-tech-that-doesnt-harvest-your-soul-a-ranked-list-of-privacy-conscious-devices-4b18072ed68a">read more here</a></p>
 
@@ -213,6 +221,13 @@ If you are no longer using a device, consider wiping the data so that it is perm
   
 </main>
 </div>
+
+<div class="js-scene">
+        <div id="scene-container">
+</div>
+    
+</div>
+
 </body>
 
 

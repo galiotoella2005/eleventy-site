@@ -17,14 +17,25 @@
       
 </head>
 <body>
+
 <header class="site-header">
 {% include "layouts/top.html" %}
 </header>
+
 <div class="home-page">
+
+<div class="home-layout">
 <h1>{{ title }} </h1>
 <p>{{ information }}</p>
 {{ content | safe }}
 </div>
+
+<div class="js-scene">
+        <div id="scene-container">
+</div>
+    
+</div>
+
 </body>
 
 
