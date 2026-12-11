@@ -1,4 +1,4 @@
----
+<!-- ---
 title: Explore the best rated wearables
 order: 6
 ---
@@ -36,4 +36,4 @@ order: 6
 </template>
 </is-land>
 
-If you would like to read more about **why** these devices are the top rated <a href="https://medium.com/@hassanali001/wearable-tech-that-doesnt-harvest-your-soul-a-ranked-list-of-privacy-conscious-devices-4b18072ed68a">read more here</a>
+If you would like to read more about **why** these devices are the top rated <a href="https://medium.com/@hassanali001/wearable-tech-that-doesnt-harvest-your-soul-a-ranked-list-of-privacy-conscious-devices-4b18072ed68a">read more here</a> -->
