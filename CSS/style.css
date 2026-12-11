@@ -1,16 +1,26 @@
 /* formating */
+:root {
+  --background: #EAF6FA;
+  --card-background: #FFFFFF;
+  --secondary-background: #C9E8F2;
+  --accent: #75BBD2;
+  --accent-dark: #527F99;
+  --text: #263D50;
+  --border: #C9E8F2;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    background-color: rgb(0, 0, 0);
-    color: white;
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+    background-color: var(--background);
+    color: var(--text);
     margin: 0px;
-    min-height: 200vh;
+    max-height: 80vh;
 }
 
 header {
-    background-color: white;
+    background-color: var(--accent-dark);
     width: 100%;
-    height: 150px;
+    height: 100px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -18,59 +28,76 @@ header {
     box-sizing: border-box;
 
 }
+
+.home-layout {
+   display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 80px 100px;
+}
+
+.home-layout h1 {
+    text-align: center;
+    margin: auto;
+}
+
 .home-page h1 {
-    color: white;
+    color: var(--text);
     font-size: 15px;
-    margin-left: 120px;
-    margin-top: 100px;
+    margin: 30px 0 10px 0;
 }
 
 .home-page h2 {
     font-size: 30px;
-    margin-left: 120px;
-    margin-right: 820px;
+    max-width: 700px;
+    margin: 0 0 10px 0;
 }
 
-p {
-    font-size: 16px;
+.home-page p {
+    font-size: 18px;
     line-height: 1.6;
-    margin-right: 50px;
+    max-width: 700px;
+    margin: 0 0 25px 0;
+}
+
+/* home page notecard */
+
+.details {
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+    max-width: 600px;
+    min-height: 300px;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: var(--card-background);
+    margin: 50px 0;
+    line-height: 1.8;
 }
 
 .scroll-button {
     display: inline-block;
-    background: #3c14ee;
+    background: var(--accent);
     padding: 12px 20px;
-    border-radius: 25px;
-    font-weight: bold;
-    transition: 0.2s ease;
-    border: 4px solid #323331;
     border-radius: 28px;
+    font-weight: bold;
+    border: 4px solid var(--text);
     box-shadow: 6px 6px 0 #323331;
-    margin-top: -200px;
-    position: relative;
-    top: -80px;
-    left: 120px
+    margin: 25px 0;
+    position: static;
 }
-
-
 
 .decor {
    text-decoration: none; 
-   color: #000;
-
+   color: var(--text);
 }
-.details {
-    border: 2px solid #ede8e8;
-    border-radius: 12px;
-    padding: 20px;
-    padding: 25px;
-    max-width: 950px;
-    position: relative;
-    background-color: #9893e9;
-    width: 100%;
-    margin: 0 auto;
 
+.home-image {
+  width: 450px !important;
+  height: 500px !important;
+  object-fit: cover;
+  margin-left: auto;
+  margin-top: -600px;
 }
 
 img{
@@ -85,15 +112,27 @@ img{
 }
 /* three-js flamingo container */
 #scene-container {
-    width:  100%;
+    width: 100%;
     height: 600px;
     overflow: hidden;
+
 }
 
 #scene-container canvas {
     display: block;
     width: 100%;
     height: 100%;
+}
+
+.js-scene {
+    width: 100%;
+    max-width: 80px;
+    height: 400px;
+    padding: 80px 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    margin: 0 10 0 10;
 }
 
 /* button clicker style */
@@ -123,23 +162,24 @@ img{
 }
 
 .site-header a{
-  color:white;
+  color:var(--text);
   font-family:Helvetica, sans-serif;
   font-weight:bold;
   font-size:20px;
   text-align: center;
   text-decoration:none;
-  background-color:#0c98ef;
+  background-color: var(--accent);
   display:inline-block;
   padding:8px 10px;
   margin-right: 10px;
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
   
   
-  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
-  text-shadow: 0px 1px 0px #000;
-  filter: dropshadow(color=#000, offx=0px, offy=1px);
+  -webkit-tap-highlight-color: var(--secondary-background);
+  text-shadow: 0px 1px 0px var(--text);
+  filter: dropshadow(var(--text), offx=0px, offy=1px);
   
-  -webkit-box-shadow:inset 0 1px 0 #FFE5C4, 0 10px 0 #090603;
+  -webkit-box-shadow:inset 0 1px 0 var(--secondary-background), 0 10px 0 var(--text);
   -moz-box-shadow:inset 0 1px 0 #FFE5C4, 0 10px 0 #090603;
   box-shadow: 6px 6px 0 #323331;
   
@@ -150,11 +190,11 @@ img{
 
 .site-header a:active{
   top:10px;
-  background-color:#e493e9;
+  background-color: var(--secondary-background);
   
-  -webkit-box-shadow:inset 0 1px 0 #FFE5C4, inset 0 -3px 0 #f5f1ed;
-  -moz-box-shadow:inset 0 1px 0 #FFE5C4, inset 0 -3pxpx 0 #f5f1ed;
-  box-shadow:inset 0 1px 0 #FFE5C4, inset 0 -3px 0 #f5f1ed;
+  -webkit-box-shadow:inset 0 1px 0 #FFE5C4, inset 0 -3px 0 var(--secondary-background);
+  -moz-box-shadow:inset 0 1px 0 #FFE5C4, inset 0 -3pxpx 0 var(--secondary-background);
+  box-shadow:inset 0 1px 0 #FFE5C4, inset 0 -3px 0 var(--secondary-background);
 }
 
 .site-header:after{
@@ -166,7 +206,7 @@ img{
   bottom:-15px;
   left:-4px;
   z-index:-1;
-  background-color:#2B1800;
+  background-color: var(--accent-dark);
   -webkit-border-radius: 5px;
   -moz-border-radius: 5px;
   border-radius: 5px;
@@ -175,16 +215,18 @@ img{
 /* border for tech page table of contents */
 ul{
     list-style-type: none;
-    border: 1px solid #A627F5;
+    border: 1px solid var(--secondary-background);
     border-radius: 10px;   
     width: 250px;
     height: 400px;
     padding: 10px;
+    background: linear-gradient(135deg, #C9E8F2, #91AEDD, #75BBD2);
+    font-weight: bold;
 }
 
 /* tech page design and hover */
 .site a {
-    color: white;
+    color: var(--text);
     text-decoration: none;
     transition: color 0.3s ease;
 }
@@ -195,7 +237,7 @@ ul{
 }
 
 .site a:hover {
-    color: #6a5acd;
+    color: var(--secondary-background);
 }
 
 /* tech page sticky nav */
@@ -204,6 +246,7 @@ ul{
     top: 0;
     z-index: 1000;
     padding: 10px;
+    
 }
 
 .topic .row {
@@ -228,31 +271,25 @@ ul{
     padding: 0;
 }
 
-.title {
-    text-decoration: underline #1b0ff6 2px;
+.main h2 {
+    width: 100%;
     text-align: center;
-    position: relative;
-    width: 73%
+    margin: 0 auto;
 } 
 
 .notecard {
-    border: 2px solid #ede8e8;
+    border: 2px solid var(--border);
     border-radius: 12px;
     padding: 20px;
     margin-left: 350px;
     padding: 25px;
     max-width: 950px;
     position: relative;
-    background-color: #9893e9;
+    background-color: var(--card-background);
 }
 
-.js-scene {
-    height: 80px;
-    width: 600px;
-    margin-left: 680px;
-    margin-top: -250px;
-    margin-bottom: 600px;
-    position: relative
+.notecard h2 {
+    margin-bottom: 40px;
 }
 
 html {
