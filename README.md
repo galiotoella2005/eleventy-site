@@ -1,1 +1,2 @@
 <a href="https://www.aihonestybadge.com" target="_blank" rel="noopener"><img src="https://www.aihonestybadge.com/badges/ai-assisted-small.svg" alt="AI Assisted" height="20"></a> 
+For this project I wanted to focus on building my skills while using AI for assistance. For me this looked like using ChatGPT whenever I had a "bug" in my code or simply needed help with the formatting of my website. Every instance in which I used AI was for a learning and building experience, I never copy + pasted the results it gave me. 
