@@ -4,19 +4,12 @@ order: 2
 ---
 
 ### Types of data VR headsets collect:
-**Biometric data:** VR headsets can gather biometric data through eye movements, pupil dilation, facial expressions, and heart rate. All of this data can be used to infer emotions and reactions.
+  <section class="main2-style">- Biometric data:</section> <p> VR headsets can gather biometric data through eye movements, pupil dilation, facial expressions, and heart rate. All of this data can be used to infer emotions and reactions. </p>
 
-**Behavioral data:** Behavioral data is how users interact with digital objects, their movement within virtual spaces, and response patterns.
+  <section class="main2-style">- Behavioral data:</section> <p> Behavioral data is how users interact with digital objects, their movement within virtual spaces, and response patterns. </p>
 
-**Location data:** Location data shows the physical location of where users interact with AR/VR applications.
+  <section class="main2-style">- Location data:</section> <p> Location data shows the physical location of where users interact with AR/VR applications. </p>
 
 ### Types of data Smartwatches collect:
-**Health Information:** Smartwatches collect things like number of steps, heart rate, VO2 max (oxygen uptake), calorie counting, sleep time, skin temperature and physical activity
-
-
-
-<!-- <figure>
-<img src="images/smartwatch.jpg" alt="A wrist with a smartwatch">
-<figcaption>Photo by GettyImages, <a href="https://mcpress.mayoclinic.org/uploads/2024/10/LearnWearableDevicexGettyImages-1130693402-1120x640.jpg">Source</a></figcaption>
-</figure> -->
+  <section class="main2-style">- Health information:</section> <p> Smartwatches collect things like number of steps, heart rate, VO2 max (oxygen uptake), calorie counting, sleep time, skin temperature and physical activity. </p>
 

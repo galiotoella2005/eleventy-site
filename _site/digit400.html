@@ -22,7 +22,7 @@
 <nav class="holo">
     <a href="index.html">Home</a>
     <a href="guide.html">Tech Guide</a>
-    <a href="https://github.com/galiotoella2005/eleventy-site">DIGIT 400</a>
+    <a href="digit400.html">DIGIT 400</a>
     <a href="https://www.zotero.org/groups/6650821/tech_issue_research/library">Zotero Library</a>
 </nav>
 </header>
@@ -30,10 +30,40 @@
 <div class="home-page">
 
 <div class="home-layout">
-<h1>My Tech Issue Guide </h1>
+<h1> </h1>
 <p></p>
+<div class="notecard2">
+    <h2>DIGIT 400 Classwork Connection</h2>
+    <h3>My First Island: Petite-Vue Counter</h3>
+    
+    <p>Click the button if you read all the way here!</p>
+    
+    <is-land on:visible>
+      <div id="counter" v-scope="{ count: 0 }">
+        <p>Count: <span v-text="count"></span></p>
+        <button @click="count++">Add one</button>
+      </div>
+    
+      <template data-island>
+        <script type="module">
+          import { createApp } from './js/petite-vue.js';
+          createApp().mount('#counter');
+        </script>
+      </template>
+    </is-land>
+    
+    <hr>
+    
+    <h2>My Three.js Scene</h2>
 
-#hi
+    
+    <is-land on:visible>
+      <div id="scene-container"></div>
+      <template data-island>
+        <script type="module" src="./js/threeScene.js"></script>
+      </template>
+    </is-land>
+</div>
 </div>
 
 <div class="js-scene">
@@ -41,7 +71,13 @@
 </div>
     
 </div>
-
+</div>
+<p class="license">
+        © 2026 Ella Galioto |
+        <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+            CC BY-NC-SA 4.0
+        </a>
+    </p>
 </body>
 
 
